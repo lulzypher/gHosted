@@ -1,6 +1,10 @@
-# gHosted — messenger at gHosted.u
+# gHosted
 
-**gHosted.u** is the **messenger webapp** for [**DreamSystemz**](https://github.com/lulzypher/alt.dream). Like **Messenger** with **Facebook**:
+A mobile-first decentralized social app with messaging, communities and customizable layouts. This repository currently ships the messenger. The broader app is in development.
+
+## Messenger deployment
+
+**gHosted.u** is the **messenger webapp** for [**the gHosted social platform**](https://github.com/lulzypher/alt.dream). Like **Messenger** with **Facebook**:
 
 | URL | What you get |
 |-----|----------------|
